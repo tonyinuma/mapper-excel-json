@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 
 import laravel from '../../images/laravel.svg';
 import sky from '../../images/sky.webp';
+import ExcelConverter from '../welcome/ExcelConverter';
 
 interface Props {
     laravelVersion: string;
@@ -14,6 +15,7 @@ export default function Welcome({ laravelVersion }: Props) {
         <>
             <div className="relative flex min-h-screen flex-col items-center justify-center overflow-hidden bg-white text-[#706f6c]">
                 <Terrain />
+                <ExcelConverter />
 
                 <footer className="absolute inset-x-0 bottom-6 flex items-center justify-center gap-4">
                     <img
